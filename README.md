@@ -1,3 +1,5 @@
+<img width="1697" height="712" alt="Screenshot 2026-12-15 192412" src="https://github.com/user-attachments/assets/fe1f69dd-690b-48b7-8d3b-be78e3c8e0a7" />
+
 # Are the Campaigns Working?
 
 A campaign planning agent and source-record evaluator built for HackerRank Orchestrate, December 2026. Given a client brief and a decision cutoff, it recommends which ad variants to fund, where to run them, and how much to spend. Each recommendation includes the evidence behind the decision, any money held back, and where relevant, an experiment that could change the plan.
