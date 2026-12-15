@@ -1,3 +1,5 @@
+ARCHITECTURE
+
 <img width="1697" height="712" alt="Screenshot 2026-12-15 192412" src="https://github.com/user-attachments/assets/fe1f69dd-690b-48b7-8d3b-be78e3c8e0a7" />
 
 # Are the Campaigns Working?
